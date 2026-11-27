@@ -1,1 +1,8 @@
-{ "cleanUrls": false, "trailingSlash": false }
+{
+  "rewrites": [
+    {
+      "source": "/api/:path*",
+      "destination": "https://campus-find-ynbs.onrender.com/api/:path*"
+    }
+  ]
+}
